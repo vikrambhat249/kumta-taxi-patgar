@@ -1,4 +1,4 @@
-# Sridurga Travels, Bargi: website
+# Sridurga Travels: website
 
 One static page. No build step.
 
