@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <defs>
+    <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8714a"/>
+      <stop offset=".5" stop-color="#7a4a2b"/>
+      <stop offset="1" stop-color="#4a2a17"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9e8ee"/>
+      <stop offset="1" stop-color="#435662"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="322" cy="256" rx="292" ry="14" fill="#000" opacity=".35"/>
+  <!-- body, facing right -->
+  <path fill="url(#paint)" d="M38 222 L34 168 Q36 142 48 126 L74 82 Q86 64 112 62 L330 58 Q368 60 398 80 L464 130 L556 146 Q598 156 606 184 L610 214 Q608 230 590 232 L52 232 Q40 232 38 222 Z"/>
+  <!-- roof rail -->
+  <path d="M120 52 H318" stroke="#c9b8a8" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- windows -->
+  <path fill="url(#glass)" d="M82 124 L100 86 Q106 76 120 76 L166 75 L166 124 Z"/>
+  <path fill="url(#glass)" d="M178 75 L262 73 L262 124 L178 124 Z"/>
+  <path fill="url(#glass)" d="M274 73 L330 72 Q360 74 384 90 L434 128 L274 124 Z"/>
+  <!-- shine and door lines -->
+  <path d="M44 152 Q300 136 590 166" stroke="#e3b891" stroke-width="3" opacity=".7" fill="none"/>
+  <path d="M172 128 V218 M268 128 V220 M440 134 Q452 178 440 220" stroke="#3a2010" stroke-width="2" fill="none"/>
+  <path d="M190 150 h24 M286 150 h24" stroke="#d9c6b5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M420 126 q22 -6 30 12 h-28 z" fill="#4a2a17"/>
+  <!-- lights, bumper, yellow plate -->
+  <path d="M566 160 q30 6 36 24 l-34 -4 z" fill="#fff3c4"/>
+  <path d="M36 140 l14 -4 2 36 -16 2 z" fill="#c8322b"/>
+  <path d="M36 214 H610 L608 224 Q604 232 590 232 H52 Q40 232 38 222 Z" fill="#2b1a10"/>
+  <rect x="572" y="194" width="36" height="16" rx="3" fill="#ffcc00"/>
+  <!-- wheels -->
+  <g fill="#17110d">
+    <circle cx="140" cy="224" r="48"/>
+    <circle cx="492" cy="224" r="48"/>
+  </g>
+  <g fill="#cfd3d6">
+    <circle cx="140" cy="224" r="27"/>
+    <circle cx="492" cy="224" r="27"/>
+  </g>
+  <g stroke="#6d7377" stroke-width="6">
+    <path d="M140 199 v50 M115 224 h50 M122 206 l36 36 M158 206 l-36 36"/>
+    <path d="M492 199 v50 M467 224 h50 M474 206 l36 36 M510 206 l-36 36"/>
+  </g>
+  <g fill="#35302c">
+    <circle cx="140" cy="224" r="8"/>
+    <circle cx="492" cy="224" r="8"/>
+  </g>
+</svg>
